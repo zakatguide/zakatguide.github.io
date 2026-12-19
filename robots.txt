@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zakatguide.github.io/sitemap.xml
